@@ -1,1 +1,2 @@
-fuck it
+
+Fuck nepotism and the privileged!
